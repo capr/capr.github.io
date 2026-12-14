@@ -45,7 +45,7 @@ textarea, input {
 	<tr>
 		<td>
 			<input type="button" value="encrypt" id="encrypt">
-			<a href="https://gist.github.com/capr/faafcb47439cd6bde2ff/edit" target="_blank">go save it</a>
+			<a href="https://gist.github.com/capr/ca71dba0c8a52dd09549ce2e8495e48d/edit" target="_blank">go save it</a>
 		</td>
 	</tr>
 </table>
@@ -73,8 +73,8 @@ function decrypt() {
 }
 
 function load_gist() {
-	var gist_url = 
-		'https://gist.githubusercontent.com/capr/faafcb47439cd6bde2ff/raw/dump'
+	var gist_url =
+		'https://gist.githubusercontent.com/capr/ca71dba0c8a52dd09549ce2e8495e48d/raw/dump'
 	$.get(gist_url, function(data) {
 		$('#text').html(data)
 	})
